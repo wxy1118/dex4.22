@@ -1,0 +1,94 @@
+FITTING_PARAMS = {
+    # 手掌box参数
+    'R_hand_base_link': {
+        'type': 'box',
+        'size': (0.085579, 0.057540, 0.148628),
+        'center': [-0.076166, -0.248686, -0.012283],
+        'rotation': np.eye(3)
+    },
+    # 手指capsule参数
+    'R_thumb_proximal_base': {
+        'type': 'capsule',
+        'radius': 0.012100,
+        'half_height': 0.012519,
+        'center': [-0.001950, -0.010015, 0.001313],
+        'rotation': Rotation.from_quat([0.292115, 0.728472, 0.0, 0.619675]).as_matrix()
+    },
+    'R_thumb_proximal': {
+        'type': 'capsule',
+        'radius': 0.020304,
+        'half_height': 0.034236,
+        'center': [0.0006407322362065315, 0.024027949199080467, -0.0003472705720923841],
+        'rotation': Rotation.from_quat([-0.6484089169386144, -0.006381076338185332, 0.0, 0.7612654979041539]).as_matrix()
+    },
+    'R_thumb_intermediate': {
+        'type': 'capsule',
+        'radius': 0.016070,
+        'half_height': 0.020717,
+        'center': [-4.029189312859671e-06, 0.0028529874980449677, -0.00721397390589118],
+        'rotation': Rotation.from_quat([0.5718641380662893, -0.0002672051535246049, 0.0, 0.8203483017567025]).as_matrix()
+    },
+    'R_thumb_distal': {
+        'type': 'capsule',
+        'radius': 0.009418,
+        'half_height': 0.015108,
+        'center': [3.7816964322701097e-05, 0.01230395957827568, -0.00033679252373985946],
+        'rotation': Rotation.from_quat([0.6402217342490621, 0.00015978325692126482, 0.0, 0.7681901492888555]).as_matrix()
+    },
+    'R_index_proximal': {
+        'type': 'capsule',
+        'radius': 0.015369,
+        'half_height': 0.022734,
+        'center': [0.009864111430943012, 0.01578507199883461, 0.001300989999435842],
+        'rotation': Rotation.from_quat([0.5552047589412076, 0.0003514391119271195, 0.0, 0.8317136238751811]).as_matrix()
+    },
+    'R_index_distal': {
+        'type': 'capsule',
+        'radius': 0.008872,
+        'half_height': 0.026721,
+        'center': [0.008319281972944736, 0.01718709245324135, 0.001987570896744728],
+        'rotation': Rotation.from_quat([0.5547530587890905, 0.0004392357632995397, 0.0, 0.8320149342626563]).as_matrix()
+    },
+    'R_middle_proximal': {
+        'type': 'capsule',
+        'radius': 0.015369,
+        'half_height': 0.022734,
+        'center': [0.008028306066989899, 0.01578507199883461, 0.001300989999435842],
+        'rotation': Rotation.from_quat([0.5552047589402214, 0.00035143450443071776, 0.0, 0.8317136238777862]).as_matrix()
+    },
+    'R_middle_distal': {
+        'type': 'capsule',
+        'radius': 0.009897,
+        'half_height': 0.028379,
+        'center': [0.006398341618478298, 0.02302490919828415, 0.0035935628693550825],
+        'rotation': Rotation.from_quat([0.5894817032832403, -0.00018881144925879783, 0.0, 0.8077817068023553]).as_matrix()
+    },
+    'R_ring_proximal': {
+        'type': 'capsule',
+        'radius': 0.015369,
+        'half_height': 0.022734,
+        'center': [0.007984118536114693, 0.01578507199883461, 0.001300989999435842],
+        'rotation': Rotation.from_quat([0.5552047589387349, 0.0003514275593074654, 0.0, 0.8317136238817131]).as_matrix()
+    },
+    'R_ring_distal': {
+        'type': 'capsule',
+        'radius': 0.008820,
+        'half_height': 0.026721,
+        'center': [0.008012518286705017, 0.017126290127635002, 0.0019512645667418838],
+        'rotation': Rotation.from_quat([0.7933110131640484, 0.0006380285413074998, 0.0, -0.6088162525033408]).as_matrix()
+    },
+    'R_pinky_proximal': {
+        'type': 'capsule',
+        'radius': 0.015369,
+        'half_height': 0.022734,
+        'center': [0.00785202719271183, 0.01578507199883461, 0.001300989999435842],
+        'rotation': Rotation.from_quat([0.5552047589412874, 0.0003514394845922696, 0.0, 0.8317136238749703]).as_matrix()
+    },
+    'R_pinky_distal': {
+        'type': 'capsule',
+        'radius': 0.009272,
+        'half_height': 0.022729,
+        'center': [0.007898397743701935, 0.012840831652283669, 0.0018461733125150204],
+        'rotation': Rotation.from_quat([0.8016586769767919, -0.00047781243258392407, 0.0, -0.5977818476025337]).as_matrix()
+    },
+}

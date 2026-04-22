@@ -1,0 +1,6 @@
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-slotted_bolt_m24
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-slotted_bolt_m16
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-slotted_bolt_m12
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-screwdriver
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-slotted_bolt_m20
+python scripts/validate_grasps.py --gpu 2 --val_batch 100 --mesh_path ../data/meshdata --grasp_path ../data/graspdata_mca/3 --result_path ../data/dataset_validated/3 --object_code mca-slotted_bolt_m10
