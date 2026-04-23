@@ -1,0 +1,5 @@
+python scripts/validate_grasps.py --gpu 0 --val_batch 500 --mesh_path ../data/meshdata1 --grasp_path ../data/graspdata_test_shadow/1 --result_path ../data/dataset_validated_shadow/2 --object_code mujoco-Dino_3
+python scripts/validate_grasps.py --gpu 1 --val_batch 500 --mesh_path ../data/meshdata1 --grasp_path ../data/graspdata_test_shadow/1 --result_path ../data/dataset_validated_shadow/2 --object_code mujoco-5_HTP
+python scripts/validate_grasps.py --gpu 2 --val_batch 500 --mesh_path ../data/meshdata1 --grasp_path ../data/graspdata_test_shadow/1 --result_path ../data/dataset_validated_shadow/2 --object_code mujoco-adistar_boost_m
+python scripts/validate_grasps.py --gpu 0 --val_batch 500 --mesh_path ../data/meshdata1 --grasp_path ../data/graspdata_test_shadow/1 --result_path ../data/dataset_validated_shadow/2 --object_code mujoco-3D_Dollhouse_Sink
+python scripts/validate_grasps.py --gpu 1 --val_batch 500 --mesh_path ../data/meshdata1 --grasp_path ../data/graspdata_test_shadow/1 --result_path ../data/dataset_validated_shadow/2 --object_code mujoco-2_of_Jenga_Classic_Game
